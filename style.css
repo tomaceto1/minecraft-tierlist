@@ -1,0 +1,198 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Segoe UI,Arial,sans-serif;
+}
+
+body{
+    background:#0b0d10;
+    color:white;
+}
+
+/* ================= HEADER ================= */
+
+header{
+    width:100%;
+    height:75px;
+    background:#11161d;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:0 60px;
+    border-bottom:1px solid #20262e;
+}
+
+.logo{
+    font-size:34px;
+    font-weight:800;
+    color:white;
+}
+
+.logo span{
+    color:#46b3ff;
+}
+
+nav{
+    display:flex;
+    gap:35px;
+}
+
+nav a{
+    color:#bdbdbd;
+    text-decoration:none;
+    font-size:17px;
+    transition:.25s;
+}
+
+nav a:hover{
+    color:white;
+}
+
+nav .active{
+    color:#46b3ff;
+}
+
+#search{
+    width:260px;
+    height:42px;
+    background:#1b222b;
+    border:none;
+    outline:none;
+    color:white;
+    padding-left:15px;
+    border-radius:10px;
+    font-size:15px;
+}
+
+/* ================= KITS ================= */
+
+.kit img{
+    width: 32px;
+    height: 32px;
+    object-fit: contain;
+}
+
+.kit{
+    background:#181d24;
+    border:none;
+    color:white;
+    padding:12px 22px;
+    border-radius:10px;
+    cursor:pointer;
+    font-size:15px;
+    transition:.25s;
+}
+
+.kit:hover{
+    background:#46b3ff;
+}
+
+.kit.active{
+    background:#46b3ff;
+}
+
+/* ================= TABLE ================= */
+
+table{
+    width:94%;
+    margin:auto;
+    border-collapse:collapse;
+    overflow:hidden;
+    border-radius:15px;
+}
+
+thead{
+    background:#171d25;
+}
+
+th{
+    padding:18px;
+    color:#d7d7d7;
+    font-size:15px;
+}
+
+tbody tr{
+    background:#10151c;
+    transition:.2s;
+}
+
+tbody tr:hover{
+    background:#1a222d;
+}
+
+td{
+    padding:18px;
+    text-align:center;
+    border-top:1px solid #202833;
+}
+
+/* ================= PLAYER ================= */
+
+.player{
+    display:flex;
+    align-items:center;
+    gap:15px;
+    text-align:left;
+}
+
+.player img{
+    width:46px;
+    height:46px;
+    border-radius:8px;
+}
+
+.player p{
+    color:#8c8c8c;
+    font-size:13px;
+}
+
+/* ================= TIERS ================= */
+
+.lt5,
+.ht5,
+.lt4,
+.ht4,
+.lt3,
+.ht3,
+.lt2,
+.ht2,
+.lt1,
+.ht1{
+
+    padding:6px 12px;
+    border-radius:7px;
+    font-weight:bold;
+}
+
+/* colores */
+
+.lt5{background:#5c6167;}
+.ht5{background:#6b86ff;}
+
+.lt4{background:#4caf50;}
+.ht4{background:#2ecc71;}
+
+.lt3{background:#f39c12;}
+.ht3{background:#ff9800;}
+
+.lt2{background:#d35454;}
+.ht2{background:#ff5252;}
+
+.lt1{background:#8e44ad;}
+.ht1{background:#ff00ea;}
+
+/* Scroll */
+
+::-webkit-scrollbar{
+    width:9px;
+}
+
+::-webkit-scrollbar-thumb{
+    background:#3d95ff;
+    border-radius:10px;
+}
+
+::-webkit-scrollbar-track{
+    background:#111;
+}
